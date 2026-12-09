@@ -1,8 +1,8 @@
-// Project 2: Resilient Raft -- file-based Persister (given, complete).
+// Project 2: Resilient Raft - file-based Persister (given, complete).
 // Simple whole-state-overwrite JSON file. Not the most efficient
 // possible design (a real Raft implementation appends incrementally),
 // but simple, correct, and enough to prove the "must persist before
-// replying" safety property -- see node.go's Persister interface.
+// replying" safety property - see node.go's Persister interface.
 package raft
 
 import (

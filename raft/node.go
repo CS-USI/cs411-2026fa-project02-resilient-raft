@@ -1,6 +1,6 @@
-// Project 2: Resilient Raft -- node state machine scaffold.
+// Project 2: Resilient Raft - node state machine scaffold.
 //
-// This is the Project 2 starter due November 4, 2026 -- this file is an
+// This is the Project 2 starter due November 4, 2026 - this file is an
 // architectural scaffold covering Phases 1-3's data model, not a
 // finished implementation.
 package raft
@@ -35,7 +35,7 @@ type LogEntry struct {
 
 // Persister is given: a minimal append-only-file persistence layer.
 // Persist currentTerm/votedFor/log to disk BEFORE responding to any
-// RPC that depends on them (Pro-Tip in the assignment) -- a node that
+// RPC that depends on them (Pro-Tip in the assignment) - a node that
 // "forgets" its vote after a simulated crash-and-restart is a safety
 // bug, not a performance detail.
 type Persister interface {
@@ -97,7 +97,7 @@ func (n *Node) resetElectionTimer() {
 func (n *Node) startElection() {
 	// TODO: increment currentTerm, vote for self, persist state BEFORE
 	// sending any RPCs, then fan out RequestVote RPCs to every peer
-	// concurrently (with a context.WithTimeout on each -- Pro-Tip),
+	// concurrently (with a context.WithTimeout on each - Pro-Tip),
 	// tally votes, become Leader on a majority.
 }
 
@@ -105,7 +105,7 @@ func (n *Node) startElection() {
 // gRPC service implementation, not directly by peers).
 func (n *Node) HandleRequestVote(args *pb.RequestVoteArgs) *pb.RequestVoteReply {
 	// TODO (Phase 2): term check, vote-granting rule including the log
-	// up-to-date check (same rule as Lab 8, Part A Q4) -- persist
+	// up-to-date check (same rule as Lab 8, Part A Q4) - persist
 	// currentTerm/votedFor BEFORE returning if either changed.
 	return &pb.RequestVoteReply{}
 }

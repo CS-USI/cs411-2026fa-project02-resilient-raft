@@ -1,5 +1,5 @@
-// Project 2: Resilient Raft -- KV state machine (given, complete).
-// This is deliberately simple -- the interesting engineering in this
+// Project 2: Resilient Raft - KV state machine (given, complete).
+// This is deliberately simple - the interesting engineering in this
 // project is getting commands to this state machine correctly and in
 // the right order (that's node.go's job), not the state machine
 // itself.

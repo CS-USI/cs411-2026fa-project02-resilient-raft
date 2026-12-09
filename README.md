@@ -5,7 +5,7 @@
 **Points:** 150 total, including the 15-point Distributed Phase Gate  
 **Task:** [Project_2_Resilient_Raft.md](Project_2_Resilient_Raft.md)
 
-This Go scaffold is intentionally incomplete. It includes protocol definitions, node TODOs, a KV store, and persistence helpers. It does not implement a working five-node cluster or fault-injection harness. Students build and verify those components as part of the project.
+This Go scaffold is unfinished. It includes protocol definitions, node TODOs, a KV store, and persistence helpers. It doesn't implement a working five-node cluster or fault-injection test script. Students build and verify those components as part of the project.
 
 ## Work in your own repository
 
@@ -36,5 +36,5 @@ go test -race ./raft
 
 A scaffold build is only a setup check. Your own tests must cover leader election, log matching, leader completeness, and the specified crash, partition, and stale-rejoin cases in a five-node cluster. Document the exact launch and fault-injection commands.
 
-Submit your student-owned repository URL and commit SHA, launch instructions, test and race-detector output, fault commands and traces, and the Distributed Phase Gate command, trace, and supported claim through Blackboard.
+Submit your own repository URL and commit SHA, launch instructions, test and race-detector output, fault commands and traces, and the Distributed Phase Gate command, trace, and supported claim through Blackboard.
 
